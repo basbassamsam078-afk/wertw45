@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل روابط مساعدات قطاع غزة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #00a88f; /* لون أخضر فوسفوري مريح وواضح في الوضع الداكن */
+            --bg-color: #121816;      /* خلفية داكنة جداً */
+            --card-bg: #1e2623;       /* لون البطاقات - رمادي مائل للخضرة الداكنة */
+            --text-color: #e0e0e0;       /* لون نصوص الفاتح */
+            --hover-color: #00cca9;
+            --border-color: #2c3834;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a221f;
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            color: #b0b0b0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid var(--border-color);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            border-color: var(--primary-color);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #ffffff;
+            font-size: 1.2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        .card p {
+            color: #a0a0a0;
+            font-size: 0.95rem;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 12px 20px;
+            background-color: var(--primary-color);
+            color: #121816; /* نص داكن فوق الزر الفاتح للوضوح */
+            text-decoration: none;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 700;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .card a:hover {
+            background-color: var(--hover-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 3rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        /* تحسينات لشاشات الهواتف */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.6rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>روابط مساعدات قطاع غزة</h1>
+        <p>منصة مجمعة لتسهيل الوصول إلى روابط التسجيل وتحديث البيانات للمؤسسات الإغاثية</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            
+            <div class="card">
+                <h3>الفارس الشهم 3</h3>
+                <p>منصة تقديم الطلبات والمساعدات الرسمية الخاصة بالحملة.</p>
+                <a href="https://aid.alfaresalshahm.com/sso/login" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>وكالة الأونروا للنازحين</h3>
+                <p>تحديث وتعديل بيانات النازحين المسجلين لدى الوكالة.</p>
+                <a href="https://gazaaid.unrwa.org/Login/Index?ReturnUrl=%2f" target="_blank" rel="noopener noreferrer">اضغط هنا للتحديث</a>
+            </div>
+
+            <div class="card">
+                <h3>برنامج الغذاء العالمي (WFP)</h3>
+                <p>البوابة الرسمية لتسجيل المستفيدين وتحديث بيانات القسائم الغذائية.</p>
+                <a href="https://pal.beneficiaryregistration.cbt.wfp.org/form/login" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>التسجيل لدى اليونيسيف</h3>
+                <p>رابط التسجيل للحصول على مساعدة الأطفال المالية (1250 شيكل).</p>
+                <a href="https://donate.mosd.gov.ps/war-form" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>وزارة التنمية الاجتماعية</h3>
+                <p>تحديث البيانات الحكومية لضمان الاستفادة من المنح والمساعدات القادمة.</p>
+                <a href="https://services.citizen.egaza.ps/login" target="_blank" rel="noopener noreferrer">اضغط هنا للتحديث</a>
+            </div>
+
+            <div class="card">
+                <h3>تحديث بيانات الغاز</h3>
+                <p>تحديث الرابط للتسجيل والحصول على حصة الغاز المنزلي.</p>
+                <a href="https://e-gaza.com/login" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>اللجنة المصرية</h3>
+                <p>رابط تعبئة بيانات المساعدات الإغاثية المقدمة من اللجنة المصرية.</p>
+                <a href="https://egycom.org/aid/data_form?fbclid=Iwb21leASBca1jbGNrBIFxxmV4dG4DYWVtAjExAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHloFIvsDZLUduOcD_XL3i7AuLn1WHMftHijWOVRmYYDLB6Vgja3V7MluIKHN_aem_cJU9UjkbACZbAGaUUkxxpQ" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>جمعية السنابل</h3>
+                <p>مخصص لمساعدة الأسر الفقيرة والمتعففة داخل القطاع.</p>
+                <a href="https://aid.alsanabel.org/public/registration/new" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>جمعية قطوف الخير</h3>
+                <p>تعبئة نموذج طلب المساعدة والمساندة الإغاثية.</p>
+                <a href="https://aid.kotof.org/public/index.php/registration" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>جمعية رؤية الشبابية</h3>
+                <p>رابط التسجيل في البرامج والمساعدات الخاصة بجمعية رؤية.</p>
+                <a href="https://new.yvs.ps/public/index.php/registration" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>جمعية الفجر الشبابي</h3>
+                <p>تعبئة نموذج إلكتروني لطلب المساعدات العينية والغذائية.</p>
+                <a href="https://reg.fajeryouth.org/create" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>استعلام برنامج أصيل</h3>
+                <p>فحص وتتبع حالة المساعدات والبيانات المسجلة ببرنامج أصيل.</p>
+                <a href="https://alaseel-aid-tracker.lovable.app/inquiry.html?fbclid=Iwb21leARcxyFjbGNrBFzHH2V4dG4DYWVtAjExAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHrx5MVddPwvyXrmeUEqNgzMpKzc9rWAxGmZCFx_kZFyC-xgX_rxYCM4nIdeO_aem_SmbqqFldYl3H8O6h2rKOJQ&utm_id=97758_v0_s00_e0_tv2_a1demonrtifu9p" target="_blank" rel="noopener noreferrer">اضغط هنا للاستعلام</a>
+            </div>
+
+            <div class="card">
+                <h3>مؤسسة هطول</h3>
+                <p>رابط التسجيل للاستفادة من المشاريع الإغاثية والشتوية للمؤسسة.</p>
+                <a href="https://balkbwd-star.github.io//-/?fbclid=IwdGRjcARfGNdjbGNrA_xK5GV4dG4DYWVtAjExAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHo0UT2YnNEcMDX88pjdajO0l2o0oz-RyU7TSpeoPfC3NyGjMpYheaxZWTc%20AL_aem_pyg3u30mpRReLFtTLKjI3A" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>الإغاثة الزراعية</h3>
+                <p>خاص بسكان منطقة <strong>بيت حانون فقط</strong> لتحديث بياناتهم.</p>
+                <a href="https://caab.ps/login" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+            <div class="card">
+                <h3>أصدقاء المريض</h3>
+                <p>الخدمات الإلكترونية وتحديث بيانات المرضى والمستفيدين من الجمعية.</p>
+                <a href="https://eservices.pfbs.ps/login" target="_blank" rel="noopener noreferrer">اضغط هنا للتسجيل</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>ملاحظة: هذه الروابط تم جمعها لتسهيل وصول أهلنا في غزة لجهات الإغاثة. يُرجى التأكد من إدخال البيانات بشكل صحيح للحفاظ على فرصتكم في الاستفادة.</p>
+    </footer>
+
+</body>
+</html>
